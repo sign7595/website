@@ -1,0 +1,411 @@
+#screen {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("../img/BAGGRUND.svg");
+  background-size: cover;
+  pointer-events: none;
+}
+
+#game_elements {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#foreground {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+#game_ui {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+#startside {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-image: url(../img/startside.svg);
+  background-size: cover;
+}
+
+#scoreboard {
+  position: absolute;
+  width: 14%;
+  height: 22%;
+  aspect-ratio: 100/160;
+  top: 5%;
+  left: 85%;
+  background-image: url("../img/point.svg");
+  background-size: cover;
+}
+#score {
+  color: black;
+  /* Definer font-størrelsen udfra containeren */
+  font-size: 2cqw;
+  margin: 0;
+  position: absolute;
+  left: 44%;
+  top: 38%;
+}
+
+#timeboard_container {
+  position: absolute;
+  width: 9%;
+  height: 20%;
+  aspect-ratio: 400/200;
+  top: 6%;
+  left: 3%;
+  background-image: url("../img/timeglas.svg");
+  background-size: cover;
+}
+
+#timeboard_sprite {
+  position: absolute;
+  width: 90%;
+  height: 94%;
+  left: 5%;
+  top: 1%;
+  background-image: url(../img/sand.svg);
+  background-size: cover;
+  clip-path: inset(0 0 0 0);
+}
+.timeglas_timer {
+  animation-name: timer;
+  animation-duration: 30s;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes timer {
+  0% {
+    clip-path: inset(10% 0 0 0);
+  }
+  100% {
+    clip-path: inset(100% 0 0 0);
+  }
+}
+
+#snefnug_container {
+  width: 10%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+}
+#snefnug_sprite {
+  width: 100%;
+  height: 100%;
+}
+#snefnug_container1 {
+  width: 10%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+}
+#snefnug_sprite1 {
+  width: 100%;
+  height: 100%;
+}
+
+/* .redbg {
+        background-color: red;
+      } */
+
+.pause {
+  animation-play-state: paused;
+}
+
+.fall {
+  animation-name: fall;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  to {
+    translate: 0 600%;
+  }
+}
+.fall1 {
+  animation-name: fall;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall1 {
+  to {
+    translate: 0 400%;
+  }
+}
+
+.rotate {
+  animation: rotate 1s;
+  animation-fill-mode: both;
+}
+@keyframes rotate {
+  to {
+    rotate: 360deg;
+    opacity: 0;
+  }
+}
+.blink {
+  animation: blink 1s linear 1;
+}
+@keyframes blink {
+  0% {
+    scale: 1;
+    opacity: 1;
+  }
+  20% {
+    scale: 1.2;
+    opacity: 1;
+  }
+  100% {
+    scale: 0.3;
+    opacity: 0;
+  }
+}
+#istap_container {
+  width: 10%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+}
+#istap_sprite {
+  width: 100%;
+  height: 100%;
+}
+#istap_sprite img {
+  width: 60%;
+}
+#istap_container1 {
+  width: 10%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+}
+#istap_sprite1 {
+  width: 100%;
+  height: 100%;
+}
+#istap_sprite1 img {
+  width: 60%;
+}
+#regn_container {
+  width: 10%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+}
+#regn_sprite {
+  width: 100%;
+  height: 100%;
+}
+#regn_container1 {
+  width: 10%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+}
+#regn_sprite1 {
+  width: 100%;
+  height: 100%;
+}
+
+#startscreen {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("../img/startskaerm.svg");
+  background-size: cover;
+  pointer-events: none;
+}
+#knap_start1 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/knap.svg);
+  background-size: cover;
+  left: 45%;
+  top: 60%;
+}
+#knap_info1 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/infoknap.svg);
+  background-size: cover;
+  left: 70%;
+  top: 60%;
+}
+#knap_start2 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/knap.svg);
+  background-size: cover;
+  left: 15%;
+  top: 60%;
+}
+#knap_info2 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/infoknap.svg);
+  background-size: cover;
+  left: 40%;
+  top: 70%;
+}
+#knap_info3 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/infoknap.svg);
+  background-size: cover;
+  left: 40%;
+  top: 70%;
+}
+#spil_igen1 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/spiligen.svg);
+  background-size: cover;
+  left: 20%;
+  top: 70%;
+}
+#spil_igen2 {
+  position: absolute;
+  width: 20%;
+  height: 15%;
+  aspect-ratio: 1/100;
+  background-image: url(../img/spiligen.svg);
+  background-size: cover;
+  left: 60%;
+  top: 70%;
+}
+a {
+  font-family: mali;
+  font-weight: bolder;
+  font-size: 25px;
+  list-style-type: none;
+  width: 100%;
+  height: 100%;
+  align-content: center;
+}
+
+.pos1 {
+  position: absolute;
+  left: 20%;
+  top: 0;
+}
+.pos2 {
+  position: absolute;
+  left: 40%;
+  top: 0;
+}
+.pos3 {
+  position: absolute;
+  left: 60%;
+  top: 0;
+}
+.pos4 {
+  position: absolute;
+  left: 80%;
+  top: 0;
+}
+
+#start {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-image: url(../img/startskaerm.svg);
+  background-size: cover;
+}
+#info {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-image: url(../img/infoskaerm.svg);
+  background-size: cover;
+}
+#vundet {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-image: url(../img/vinderskaerm.svg);
+  background-size: cover;
+}
+#tabt {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-image: url(../img/tabtskaerm.svg);
+  background-size: cover;
+}
+.hide {
+  display: none;
+}
+
+#energy1,
+#energy2,
+#energy3 {
+  position: absolute;
+  width: 4cqw;
+  height: 10.2%;
+  aspect-ratio: 1/1;
+  background-image: url(../img/liv.svg);
+  background-size: cover;
+  margin: 0;
+}
+#energy1 {
+  left: 78%;
+  top: 85%;
+}
+
+#energy2 {
+  left: 85%;
+  top: 85%;
+}
+#energy3 {
+  top: 85%;
+  left: 92%;
+}

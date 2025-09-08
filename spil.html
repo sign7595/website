@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spil</title>
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/spil.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Forside</a>
+        <a href="spil.html">Spil</a>
+        <a href="grafik.html">Grafik</a>
+        <a href="teknik.html">Teknik</a>
+        <a href="assets.html">Assets</a>
+      </nav>
+    </header>
+    <h1>Snemand Frost</h1>
+    <main>
+      <div id="screen">
+        <article id="game" class="hide">
+          <div id="background"></div>
+          <div id="game_elements">
+            <div id="snefnug_container" class="fall">
+              <img id="snefnug_sprite" src="img/snefnug.svg" alt="sne" />
+            </div>
+            <div id="snefnug_container1" class="fall">
+              <img id="snefnug_sprite1" src="img/snefnug.svg" alt="sne" />
+            </div>
+            <div id="istap_container" class="fall">
+              <div id="istap_sprite">
+                <img src="img/istap.svg" alt="is" />
+              </div>
+            </div>
+            <div id="istap_container1" class="fall">
+              <div id="istap_sprite1">
+                <img src="img/istap.svg" alt="is" />
+              </div>
+            </div>
+            <div id="regn_container" class="fall">
+              <img id="regn_sprite" src="img/regndraabe.svg" alt="regn" />
+            </div>
+            <div id="regn_container1" class="fall">
+              <img id="regn_sprite1" src="img/regndraabe.svg" alt="regn" />
+            </div>
+          </div>
+
+          <div id="foreground"></div>
+          <div id="game_ui">
+            <div id="scoreboard">
+              <div id="score"></div>
+            </div>
+            <div id="energyboard">
+              <div id="energy1"></div>
+              <div id="energy2"></div>
+              <div id="energy3"></div>
+            </div>
+            <div id="timeboard_container">
+              <div id="timeboard_sprite"></div>
+            </div>
+          </div>
+        </article>
+        <div id="start" class="hide">
+          <div id="knap_start1">
+            <!-- <a href="spil.html">Start</a> -->
+          </div>
+          <div id="knap_info1"></div>
+        </div>
+
+        <div id="info" class="hide">
+          <div id="knap_start2"></div>
+        </div>
+        <div id="vundet" class="hide">
+          <div id="spil_igen1"></div>
+          <div id="knap_info2"></div>
+        </div>
+        <div id="tabt" class="hide">
+          <div id="spil_igen2"></div>
+          <div id="knap_info3"></div>
+        </div>
+      </div>
+      <audio id="lyd_istap" src="sounds/lyd_istap.mp3"></audio>
+      <audio id="lyd_regndraabe" src="sounds/lyd_regndråbe.mp3"></audio>
+      <audio id="lyd_snefnug" src="sounds/lyd_snefnug.mp3"></audio>
+      <audio id="lyd_baggrund" src="sounds/baggrunds_lyd.mp3"></audio>
+      <audio id="lyd_tabt" src="sounds/tabt_lyd.mp3"></audio>
+      <audio id="lyd_vundet" src="sounds/vundet_lyd.mp3"></audio>
+    </main>
+
+    <footer></footer>
+
+    <script src="js/spil.js"></script>
+  </body>
+</html>

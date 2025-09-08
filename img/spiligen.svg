@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 408.1 174.3">
+  <!-- Generator: Adobe Illustrator 29.0.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 186)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        isolation: isolate;
+      }
+
+      .st2 {
+        fill: #fff;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .st3 {
+        font-family: Mali-SemiBold, Mali;
+        font-size: 60px;
+        font-weight: 600;
+      }
+
+      .st4 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" x="125.7" y="-1056" width="1919" height="1077"/>
+    </clipPath>
+  </defs>
+  <rect class="st2" x="54.7" y="27.5" width="305.8" height="119.3" rx="59.6" ry="59.6"/>
+  <g class="st4">
+    <path class="st2" d="M88.3,179.8h209c25.7,0,46.5,20.8,46.5,46.5h0c0,25.7-20.8,46.5-46.5,46.5H88.3c-25.7,0-46.5-20.8-46.5-46.5h0c0-25.7,20.8-46.5,46.5-46.5h0Z"/>
+  </g>
+  <g class="st1">
+    <text class="st3" transform="translate(87.1 106.8)"><tspan x="0" y="0">spil igen</tspan></text>
+  </g>
+  <path d="M135.8,9.1"/>
+</svg>
